@@ -1,5 +1,5 @@
 # Password Generator
-
+ 
 A simple console-based password generator written in Python. This tool allows users to customize their password requirements, including length and the types of characters to include.
 
 ## Features
